@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mu1",
+    "title": "Morning Breeze",
+    "artist": "A. Sound",
+    "genre": "Ambient",
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/mu1/400/240",
+    "description": "Relaxing ambient music to start your day."
+  },
+  {
+    "id": "mu2",
+    "title": "Rock Revolution",
+    "artist": "The Strikers",
+    "genre": "Rock",
+    "rating": 4.8,
+    "image": "https://picsum.photos/seed/mu2/400/240",
+    "description": "High-energy rock tracks for adrenaline lovers."
+  },
+  {
+    "id": "mu3",
+    "title": "Classical Serenity",
+    "artist": "L. Mozart",
+    "genre": "Classical",
+    "rating": 4.9,
+    "image": "https://picsum.photos/seed/mu3/400/240",
+    "description": "Peaceful classical compositions to calm your mind."
+  },
+  {
+    "id": "mu4",
+    "title": "Jazz Nights",
+    "artist": "S. Miles",
+    "genre": "Jazz",
+    "rating": 4.7,
+    "image": "https://picsum.photos/seed/mu4/400/240",
+    "description": "Smooth jazz tunes perfect for evening relaxation."
+  }
+]

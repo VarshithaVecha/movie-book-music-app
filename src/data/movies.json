@@ -1,0 +1,38 @@
+[
+  {
+    "id": "m1",
+    "title": "The Silent Shore",
+    "genre": "Drama",
+    "year": 2021,
+    "rating": 4.2,
+    "image": "https://picsum.photos/seed/m1/400/240",
+    "description": "A moving drama about family, secrets and finding home."
+  },
+  {
+    "id": "m2",
+    "title": "Skyward",
+    "genre": "Sci-Fi",
+    "year": 2019,
+    "rating": 4.6,
+    "image": "https://picsum.photos/seed/m2/400/240",
+    "description": "A visual spectacle following explorers beyond the known stars."
+  },
+  {
+    "id": "m3",
+    "title": "Laugh Till Dawn",
+    "genre": "Comedy",
+    "year": 2020,
+    "rating": 3.9,
+    "image": "https://picsum.photos/seed/m3/400/240",
+    "description": "A light-hearted comedy about friends on a wild road trip."
+  },
+  {
+    "id": "m4",
+    "title": "Midnight Chase",
+    "genre": "Thriller",
+    "year": 2022,
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/m4/400/240",
+    "description": "A tense thriller where every second counts."
+  }
+]

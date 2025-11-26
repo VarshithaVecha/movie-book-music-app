@@ -1,0 +1,38 @@
+[
+  {
+    "id": "b1",
+    "title": "Shadows of Yesterday",
+    "author": "A. K. Miller",
+    "category": "Fiction",
+    "pages": 320,
+    "image": "https://picsum.photos/seed/b1/400/240",
+    "description": "An atmospheric novel about memory and second chances."
+  },
+  {
+    "id": "b2",
+    "title": "Frontend Fundamentals",
+    "author": "R. Patel",
+    "category": "Education",
+    "pages": 210,
+    "image": "https://picsum.photos/seed/b2/400/240",
+    "description": "A concise guide to modern frontend development with practical examples."
+  },
+  {
+    "id": "b3",
+    "title": "Cooking with Fire",
+    "author": "S. Johnson",
+    "category": "Cooking",
+    "pages": 160,
+    "image": "https://picsum.photos/seed/b3/400/240",
+    "description": "Bold recipes and techniques for open-fire cooking."
+  },
+  {
+    "id": "b4",
+    "title": "Mindful Minutes",
+    "author": "L. Chang",
+    "category": "Self-help",
+    "pages": 180,
+    "image": "https://picsum.photos/seed/b4/400/240",
+    "description": "Short daily practices to reduce stress and improve focus."
+  }
+]
